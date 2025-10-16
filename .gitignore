@@ -1,0 +1,12 @@
+*.torrent
+*.txt
+*.pyc
+# Setuptools distribution folder.
+/dist/
+# Python egg metadata
+/*.egg-info
+test_torrent_dir/*
+/tests/test_torrent_data/
+.idea/
+__pycache__/
+
